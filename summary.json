@@ -1,0 +1,172 @@
+{
+  "updatedAt": "2026-12-15T11:55:10Z",
+  "title": "Hlídka",
+  "headline": {
+    "label": "Uzavřeno dnes",
+    "value": 10.0,
+    "unit": "úkolů",
+    "delta": -1.0,
+    "deltaPct": -9.1
+  },
+  "kpis": [
+    {
+      "id": "otevrene",
+      "label": "Otevřené úkoly",
+      "value": 203.0,
+      "unit": "úkolů",
+      "delta": 0.0,
+      "status": "ok"
+    },
+    {
+      "id": "posledni_plny",
+      "label": "Poslední plný běh",
+      "value": 4.5,
+      "unit": "h",
+      "delta": 0.0,
+      "status": "ok"
+    },
+    {
+      "id": "commity",
+      "label": "Commity dnes",
+      "value": 10.0,
+      "unit": "ks",
+      "delta": -2.0,
+      "status": "ok"
+    },
+    {
+      "id": "behy",
+      "label": "Běhy dnes",
+      "value": 13.0,
+      "unit": "ks",
+      "delta": -3.0,
+      "status": "ok"
+    },
+    {
+      "id": "selhani",
+      "label": "Selhání dnes",
+      "value": 0.0,
+      "unit": "ks",
+      "delta": 0.0,
+      "status": "ok"
+    },
+    {
+      "id": "po_terminu",
+      "label": "Sektory po termínu",
+      "value": 0.0,
+      "unit": "ks",
+      "delta": 0.0,
+      "status": "ok"
+    }
+  ],
+  "series": [
+    {
+      "id": "uzavreno",
+      "label": "Uzavřené úkoly / den",
+      "points": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        46.0,
+        63.0,
+        34.0,
+        40.0,
+        33.0,
+        57.0,
+        36.0,
+        20.0,
+        25.0,
+        45.0,
+        17.0,
+        2.0,
+        1.0,
+        2.0,
+        1.0,
+        2.0,
+        47.0,
+        7.0,
+        7.0,
+        13.0,
+        11.0,
+        10.0
+      ]
+    },
+    {
+      "id": "commity",
+      "label": "Commity / den",
+      "points": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        65.0,
+        76.0,
+        68.0,
+        67.0,
+        26.0,
+        46.0,
+        27.0,
+        21.0,
+        30.0,
+        40.0,
+        8.0,
+        2.0,
+        1.0,
+        1.0,
+        5.0,
+        26.0,
+        35.0,
+        20.0,
+        18.0,
+        19.0,
+        12.0,
+        10.0
+      ]
+    },
+    {
+      "id": "behy",
+      "label": "Běhy / den",
+      "points": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        11.0,
+        21.0,
+        17.0,
+        17.0,
+        8.0,
+        17.0,
+        10.0,
+        14.0,
+        17.0,
+        19.0,
+        8.0,
+        6.0,
+        9.0,
+        10.0,
+        11.0,
+        17.0,
+        16.0,
+        23.0,
+        10.0,
+        13.0,
+        16.0,
+        13.0
+      ]
+    }
+  ],
+  "url": "https://mp.taildbd514.ts.net/"
+}
