@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T01:11:25Z",
+  "updatedAt": "2026-12-16T01:21:23Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
-    "value": 0.0,
+    "value": 4.0,
     "unit": "úkolů",
-    "delta": -16.0,
-    "deltaPct": -100.0
+    "delta": -12.0,
+    "deltaPct": -75.0
   },
   "kpis": [
     {
@@ -21,28 +21,28 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 7.8,
+      "value": 0.9,
       "unit": "h",
       "delta": 0.0,
-      "status": "warn",
+      "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "commity",
       "label": "Commity dnes",
-      "value": 0.0,
+      "value": 1.0,
       "unit": "ks",
-      "delta": -14.0,
-      "status": "warn",
+      "delta": -13.0,
+      "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "behy",
       "label": "Běhy dnes",
-      "value": 0.0,
+      "value": 1.0,
       "unit": "ks",
-      "delta": -18.0,
-      "status": "warn",
+      "delta": -17.0,
+      "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
@@ -75,19 +75,19 @@
     {
       "id": "uzavreno_7d",
       "label": "Uzavřeno za 7 dní",
-      "value": 101.0,
+      "value": 105.0,
       "unit": "úkolů",
-      "delta": 31.0,
+      "delta": 35.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "plne_behy",
       "label": "Plné běhy dnes",
-      "value": 0.0,
+      "value": 1.0,
       "unit": "ks",
-      "delta": -11.0,
-      "status": "warn",
+      "delta": -10.0,
+      "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
@@ -134,7 +134,7 @@
         13.0,
         11.0,
         16.0,
-        0.0
+        4.0
       ]
     },
     {
@@ -170,7 +170,7 @@
         19.0,
         12.0,
         14.0,
-        0.0
+        1.0
       ]
     },
     {
@@ -206,7 +206,7 @@
         13.0,
         16.0,
         18.0,
-        0.0
+        1.0
       ]
     },
     {
@@ -278,7 +278,7 @@
         83.0,
         104.0,
         142.0,
-        0.0
+        23.0
       ]
     }
   ],
