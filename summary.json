@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T22:56:22Z",
+  "updatedAt": "2026-12-18T23:06:22Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
-    "value": 32.0,
+    "value": 0.0,
     "unit": "úkolů",
-    "delta": 10.0,
-    "deltaPct": 45.5
+    "delta": -32.0,
+    "deltaPct": -100.0
   },
   "kpis": [
     {
@@ -21,7 +21,7 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 18.5,
+      "value": 18.7,
       "unit": "h",
       "delta": 0.0,
       "status": "bad",
@@ -30,19 +30,19 @@
     {
       "id": "commity",
       "label": "Commity dnes",
-      "value": 21.0,
+      "value": 0.0,
       "unit": "ks",
-      "delta": -5.0,
-      "status": "ok",
+      "delta": -21.0,
+      "status": "warn",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "behy",
       "label": "Běhy dnes",
-      "value": 17.0,
+      "value": 0.0,
       "unit": "ks",
-      "delta": 8.0,
-      "status": "ok",
+      "delta": -17.0,
+      "status": "warn",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
@@ -75,19 +75,19 @@
     {
       "id": "uzavreno_7d",
       "label": "Uzavřeno za 7 dní",
-      "value": 127.0,
+      "value": 120.0,
       "unit": "úkolů",
-      "delta": 65.0,
+      "delta": 53.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "plne_behy",
       "label": "Plné běhy dnes",
-      "value": 2.0,
+      "value": 0.0,
       "unit": "ks",
-      "delta": -4.0,
-      "status": "ok",
+      "delta": -2.0,
+      "status": "warn",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
@@ -95,7 +95,7 @@
       "label": "Prázdné běhy dnes",
       "value": 0.0,
       "unit": "ks",
-      "delta": -1.0,
+      "delta": 0.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     }
@@ -105,7 +105,6 @@
       "id": "uzavreno",
       "label": "Uzavřené úkoly / den",
       "points": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -134,14 +133,14 @@
         16.0,
         26.0,
         22.0,
-        32.0
+        32.0,
+        0.0
       ]
     },
     {
       "id": "commity",
       "label": "Commity / den",
       "points": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -170,14 +169,14 @@
         14.0,
         12.0,
         26.0,
-        21.0
+        21.0,
+        0.0
       ]
     },
     {
       "id": "behy",
       "label": "Běhy / den",
       "points": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -206,14 +205,14 @@
         18.0,
         22.0,
         9.0,
-        17.0
+        17.0,
+        0.0
       ]
     },
     {
       "id": "selhani",
       "label": "Selhání / den",
       "points": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -242,6 +241,7 @@
         1.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
@@ -249,7 +249,6 @@
       "id": "burn",
       "label": "Spotřeba limitu 5 h (součet %) / den",
       "points": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -278,7 +277,8 @@
         142.0,
         141.0,
         184.0,
-        116.0
+        116.0,
+        0.0
       ]
     }
   ],
