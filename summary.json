@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:16:21Z",
+  "updatedAt": "2026-12-19T12:26:21Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
@@ -21,10 +21,10 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 4.9,
+      "value": 5.1,
       "unit": "h",
       "delta": 0.0,
-      "status": "ok",
+      "status": "warn",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
@@ -66,7 +66,7 @@
     {
       "id": "nejstarsi",
       "label": "Nejstarší úkol",
-      "value": 24.0,
+      "value": 25.0,
       "unit": "dní",
       "delta": 0.0,
       "status": "ok",
