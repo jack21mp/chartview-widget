@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-20T10:21:21Z",
+  "updatedAt": "2026-12-20T10:31:21Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
-    "value": 3.0,
+    "value": 4.0,
     "unit": "úkolů",
-    "delta": -11.0,
-    "deltaPct": -78.6
+    "delta": -10.0,
+    "deltaPct": -71.4
   },
   "kpis": [
     {
       "id": "otevrene",
       "label": "Otevřené úkoly",
-      "value": 122.0,
+      "value": 120.0,
       "unit": "úkolů",
       "delta": 0.0,
       "status": "ok",
@@ -21,7 +21,7 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 3.0,
+      "value": 3.1,
       "unit": "h",
       "delta": 0.0,
       "status": "ok",
@@ -39,9 +39,9 @@
     {
       "id": "behy",
       "label": "Běhy dnes",
-      "value": 11.0,
+      "value": 12.0,
       "unit": "ks",
-      "delta": -11.0,
+      "delta": -10.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
@@ -75,9 +75,9 @@
     {
       "id": "uzavreno_7d",
       "label": "Uzavřeno za 7 dní",
-      "value": 124.0,
+      "value": 125.0,
       "unit": "úkolů",
-      "delta": 45.0,
+      "delta": 46.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
@@ -134,7 +134,7 @@
         22.0,
         32.0,
         14.0,
-        3.0
+        4.0
       ]
     },
     {
@@ -206,7 +206,7 @@
         9.0,
         17.0,
         22.0,
-        11.0
+        12.0
       ]
     },
     {
@@ -278,7 +278,7 @@
         184.0,
         116.0,
         21.0,
-        49.0
+        51.0
       ]
     }
   ],
