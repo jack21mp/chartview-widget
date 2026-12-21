@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:21:22Z",
+  "updatedAt": "2026-12-21T01:31:23Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
@@ -21,7 +21,7 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 18.0,
+      "value": 18.1,
       "unit": "h",
       "delta": 0.0,
       "status": "bad",
@@ -39,9 +39,9 @@
     {
       "id": "behy",
       "label": "Běhy dnes",
-      "value": 2.0,
+      "value": 3.0,
       "unit": "ks",
-      "delta": -22.0,
+      "delta": -21.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
@@ -206,7 +206,7 @@
         17.0,
         22.0,
         24.0,
-        2.0
+        3.0
       ]
     },
     {
@@ -278,7 +278,7 @@
         116.0,
         21.0,
         85.0,
-        5.0
+        7.0
       ]
     }
   ],
