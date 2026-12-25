@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T22:51:22Z",
+  "updatedAt": "2026-12-25T23:01:22Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
-    "value": 88.0,
+    "value": 0.0,
     "unit": "úkolů",
-    "delta": 30.0,
-    "deltaPct": 51.7
+    "delta": -88.0,
+    "deltaPct": -100.0
   },
   "kpis": [
     {
       "id": "otevrene",
       "label": "Úkoly k práci",
-      "value": 9.0,
+      "value": 18.0,
       "unit": "úkolů",
       "delta": 0.0,
       "status": "ok",
@@ -21,7 +21,7 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 2.4,
+      "value": 2.6,
       "unit": "h",
       "delta": 0.0,
       "status": "ok",
@@ -30,28 +30,28 @@
     {
       "id": "commity",
       "label": "Commity dnes",
-      "value": 22.0,
+      "value": 0.0,
       "unit": "ks",
-      "delta": -26.0,
-      "status": "ok",
+      "delta": -22.0,
+      "status": "warn",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "behy",
       "label": "Běhy dnes",
-      "value": 13.0,
+      "value": 0.0,
       "unit": "ks",
-      "delta": 0.0,
-      "status": "ok",
+      "delta": -13.0,
+      "status": "warn",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "selhani",
       "label": "Selhání dnes",
-      "value": 1.0,
+      "value": 0.0,
       "unit": "ks",
       "delta": 0.0,
-      "status": "warn",
+      "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
@@ -66,7 +66,7 @@
     {
       "id": "nejstarsi",
       "label": "Nejstarší úkol",
-      "value": 1.0,
+      "value": 14.0,
       "unit": "dní",
       "delta": 0.0,
       "status": "ok",
@@ -75,19 +75,19 @@
     {
       "id": "uzavreno_7d",
       "label": "Uzavřeno za 7 dní",
-      "value": 244.0,
+      "value": 230.0,
       "unit": "úkolů",
-      "delta": 117.0,
+      "delta": 96.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "plne_behy",
       "label": "Plné běhy dnes",
-      "value": 7.0,
+      "value": 0.0,
       "unit": "ks",
-      "delta": -4.0,
-      "status": "ok",
+      "delta": -7.0,
+      "status": "warn",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
@@ -105,7 +105,6 @@
       "id": "uzavreno",
       "label": "Uzavřené úkoly / den",
       "points": [
-        34.0,
         40.0,
         33.0,
         57.0,
@@ -134,14 +133,14 @@
         1.0,
         75.0,
         58.0,
-        88.0
+        88.0,
+        0.0
       ]
     },
     {
       "id": "commity",
       "label": "Commity / den",
       "points": [
-        68.0,
         67.0,
         26.0,
         46.0,
@@ -170,14 +169,14 @@
         2.0,
         29.0,
         48.0,
-        22.0
+        22.0,
+        0.0
       ]
     },
     {
       "id": "behy",
       "label": "Běhy / den",
       "points": [
-        17.0,
         17.0,
         8.0,
         17.0,
@@ -206,14 +205,14 @@
         10.0,
         8.0,
         13.0,
-        13.0
+        13.0,
+        0.0
       ]
     },
     {
       "id": "selhani",
       "label": "Selhání / den",
       "points": [
-        0.0,
         0.0,
         0.0,
         1.0,
@@ -242,14 +241,14 @@
         0.0,
         0.0,
         0.0,
-        1.0
+        1.0,
+        0.0
       ]
     },
     {
       "id": "burn",
       "label": "Spotřeba limitu 5 h (součet %) / den",
       "points": [
-        248.0,
         229.0,
         135.0,
         205.0,
@@ -278,7 +277,8 @@
         46.0,
         253.0,
         252.0,
-        209.0
+        209.0,
+        0.0
       ]
     }
   ],
