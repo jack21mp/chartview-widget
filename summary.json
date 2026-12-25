@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:36:25Z",
+  "updatedAt": "2026-12-25T21:51:24Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
@@ -11,17 +11,17 @@
   "kpis": [
     {
       "id": "otevrene",
-      "label": "Otevřené úkoly",
-      "value": 140.0,
+      "label": "Úkoly k práci",
+      "value": 10.0,
       "unit": "úkolů",
       "delta": 0.0,
-      "status": "warn",
+      "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=fronta"
     },
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 1.2,
+      "value": 1.4,
       "unit": "h",
       "delta": 0.0,
       "status": "ok",
@@ -66,10 +66,10 @@
     {
       "id": "nejstarsi",
       "label": "Nejstarší úkol",
-      "value": 31.0,
+      "value": 1.0,
       "unit": "dní",
       "delta": 0.0,
-      "status": "warn",
+      "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=fronta"
     },
     {
