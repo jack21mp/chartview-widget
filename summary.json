@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T06:06:22Z",
+  "updatedAt": "2026-12-26T06:16:21Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
-    "value": 14.0,
+    "value": 18.0,
     "unit": "úkolů",
-    "delta": -74.0,
-    "deltaPct": -84.1
+    "delta": -70.0,
+    "deltaPct": -79.5
   },
   "kpis": [
     {
@@ -21,7 +21,7 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 2.7,
+      "value": 0.8,
       "unit": "h",
       "delta": 0.0,
       "status": "ok",
@@ -30,18 +30,18 @@
     {
       "id": "commity",
       "label": "Commity dnes",
-      "value": 6.0,
+      "value": 9.0,
       "unit": "ks",
-      "delta": -16.0,
+      "delta": -13.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "behy",
       "label": "Běhy dnes",
-      "value": 1.0,
+      "value": 2.0,
       "unit": "ks",
-      "delta": -12.0,
+      "delta": -11.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
@@ -75,18 +75,18 @@
     {
       "id": "uzavreno_7d",
       "label": "Uzavřeno za 7 dní",
-      "value": 244.0,
+      "value": 248.0,
       "unit": "úkolů",
-      "delta": 110.0,
+      "delta": 114.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "plne_behy",
       "label": "Plné běhy dnes",
-      "value": 1.0,
+      "value": 2.0,
       "unit": "ks",
-      "delta": -6.0,
+      "delta": -5.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
@@ -134,7 +134,7 @@
         75.0,
         58.0,
         88.0,
-        14.0
+        18.0
       ]
     },
     {
@@ -170,7 +170,7 @@
         29.0,
         48.0,
         22.0,
-        6.0
+        9.0
       ]
     },
     {
@@ -206,7 +206,7 @@
         8.0,
         13.0,
         13.0,
-        1.0
+        2.0
       ]
     },
     {
@@ -278,7 +278,7 @@
         253.0,
         252.0,
         209.0,
-        28.999999999999996
+        52.0
       ]
     }
   ],
