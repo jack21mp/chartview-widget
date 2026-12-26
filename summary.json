@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-26T14:51:21Z",
+  "updatedAt": "2026-12-26T15:01:21Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
-    "value": 18.0,
+    "value": 25.0,
     "unit": "úkolů",
-    "delta": -70.0,
-    "deltaPct": -79.5
+    "delta": -63.0,
+    "deltaPct": -71.6
   },
   "kpis": [
     {
       "id": "otevrene",
       "label": "Úkoly k práci",
-      "value": 8.0,
+      "value": 6.0,
       "unit": "úkolů",
       "delta": 0.0,
       "status": "ok",
@@ -21,27 +21,27 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 9.4,
+      "value": 0.6,
       "unit": "h",
       "delta": 0.0,
-      "status": "warn",
+      "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "commity",
       "label": "Commity dnes",
-      "value": 9.0,
+      "value": 14.0,
       "unit": "ks",
-      "delta": -13.0,
+      "delta": -8.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "behy",
       "label": "Běhy dnes",
-      "value": 2.0,
+      "value": 3.0,
       "unit": "ks",
-      "delta": -11.0,
+      "delta": -10.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
@@ -75,18 +75,18 @@
     {
       "id": "uzavreno_7d",
       "label": "Uzavřeno za 7 dní",
-      "value": 248.0,
+      "value": 255.0,
       "unit": "úkolů",
-      "delta": 114.0,
+      "delta": 121.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "plne_behy",
       "label": "Plné běhy dnes",
-      "value": 2.0,
+      "value": 3.0,
       "unit": "ks",
-      "delta": -5.0,
+      "delta": -4.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
@@ -134,7 +134,7 @@
         75.0,
         58.0,
         88.0,
-        18.0
+        25.0
       ]
     },
     {
@@ -170,7 +170,7 @@
         29.0,
         48.0,
         22.0,
-        9.0
+        14.0
       ]
     },
     {
@@ -206,7 +206,7 @@
         8.0,
         13.0,
         13.0,
-        2.0
+        3.0
       ]
     },
     {
@@ -278,7 +278,7 @@
         253.0,
         252.0,
         209.0,
-        52.0
+        78.0
       ]
     }
   ],
