@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:26:21Z",
+  "updatedAt": "2026-12-27T18:41:21Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
@@ -21,7 +21,7 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 4.0,
+      "value": 4.3,
       "unit": "h",
       "delta": 0.0,
       "status": "ok",
@@ -93,7 +93,7 @@
     {
       "id": "naplanovane",
       "label": "Čeká na termín",
-      "value": 136.0,
+      "value": 135.0,
       "unit": "úkolů",
       "delta": 0.0,
       "status": "ok",
