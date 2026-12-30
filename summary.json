@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:36:22Z",
+  "updatedAt": "2026-12-30T08:41:22Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
@@ -93,7 +93,7 @@
     {
       "id": "naplanovane",
       "label": "Čeká na termín",
-      "value": 138.0,
+      "value": 139.0,
       "unit": "úkolů",
       "delta": 0.0,
       "status": "ok",
