@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:31:22Z",
+  "updatedAt": "2027-01-02T16:41:22Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
@@ -21,7 +21,7 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 1.1,
+      "value": 0.3,
       "unit": "h",
       "delta": 0.0,
       "status": "ok",
@@ -30,18 +30,18 @@
     {
       "id": "commity",
       "label": "Commity dnes",
-      "value": 16.0,
+      "value": 18.0,
       "unit": "ks",
-      "delta": -16.0,
+      "delta": -14.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
     {
       "id": "behy",
       "label": "Běhy dnes",
-      "value": 15.0,
+      "value": 16.0,
       "unit": "ks",
-      "delta": -6.0,
+      "delta": -5.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
@@ -84,9 +84,9 @@
     {
       "id": "plne_behy",
       "label": "Plné běhy dnes",
-      "value": 13.0,
+      "value": 14.0,
       "unit": "ks",
-      "delta": -5.0,
+      "delta": -4.0,
       "status": "ok",
       "url": "https://mp.taildbd514.ts.net/#hlidka=zdravi"
     },
@@ -170,7 +170,7 @@
         12.0,
         15.0,
         32.0,
-        16.0
+        18.0
       ]
     },
     {
@@ -206,7 +206,7 @@
         9.0,
         9.0,
         21.0,
-        15.0
+        16.0
       ]
     },
     {
@@ -278,7 +278,7 @@
         59.0,
         75.0,
         133.0,
-        80.0
+        84.0
       ]
     }
   ],
