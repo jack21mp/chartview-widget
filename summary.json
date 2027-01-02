@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:36:24Z",
+  "updatedAt": "2027-01-02T03:46:24Z",
   "title": "Hlídka",
   "headline": {
     "label": "Uzavřeno dnes",
@@ -12,7 +12,7 @@
     {
       "id": "otevrene",
       "label": "Úkoly k práci",
-      "value": 11.0,
+      "value": 10.0,
       "unit": "úkolů",
       "delta": 0.0,
       "status": "ok",
@@ -21,7 +21,7 @@
     {
       "id": "posledni_plny",
       "label": "Poslední plný běh",
-      "value": 2.1,
+      "value": 2.3,
       "unit": "h",
       "delta": 0.0,
       "status": "ok",
